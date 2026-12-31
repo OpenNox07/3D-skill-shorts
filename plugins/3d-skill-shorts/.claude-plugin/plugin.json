@@ -1,0 +1,6 @@
+{
+  "name": "3d-skill-shorts",
+  "version": "1.7.0",
+  "description": "Make 3D-skill-shorts animated shorts with AI: 4 routes — Audio-Short (idea to script to voiceover to MP4 via three.js + Playwright with exact -6 dB audio mix), Fast Preview (Remotion + three.js), Studio/Blender Pro (Cycles headless), and horizontal 16:9 what-if style. Includes prompts, measured style targets, 27-row quality gate, and automated checks.",
+  "author": { "name": "3D-skill-shorts" }
+}

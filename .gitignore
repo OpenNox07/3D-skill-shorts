@@ -1,0 +1,8 @@
+node_modules/
+out/
+*.mp4
+__pycache__/
+still_frame_ref.json
+.browser/
+studio_work/
+plugins/3d-skill-shorts/skills/3d-skill-shorts/studio/puppets/package-lock.json
